@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Планер",
+  "outputfilename": "planer",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Владислав Петров"
+  },
+  "info": {
+    "companyName": "КПО",
+    "productName": "Планер",
+    "productVersion": "1.0.0",
+    "copyright": "Владислав Петров",
+    "comments": "Курсовой проект: локальный планировщик"
+  }
+}
